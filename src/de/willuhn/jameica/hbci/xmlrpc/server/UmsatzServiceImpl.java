@@ -260,6 +260,7 @@ public class UmsatzServiceImpl extends AbstractServiceImpl implements UmsatzServ
       map.put(KEY_ID,                u.getID());
       map.put(KEY_KONTO_ID,          u.getKonto().getID());
       map.put(KEY_GEGENKONTO_NAME,   StringUtil.notNull(u.getGegenkontoName()));
+      map.put(KEY_GEGENKONTO_NAME2,  StringUtil.notNull(u.getGegenkontoName2()));
       map.put(KEY_GEGENKONTO_NUMMER, StringUtil.notNull(u.getGegenkontoNummer()));
       map.put(KEY_GEGENKONTO_BLZ,    StringUtil.notNull(u.getGegenkontoBLZ()));
       map.put(KEY_ART,               StringUtil.notNull(u.getArt()));
