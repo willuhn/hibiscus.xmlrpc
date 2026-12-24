@@ -29,6 +29,7 @@ public interface UmsatzService extends Service
   public static final String KEY_ID                = "id";
   public static final String KEY_KONTO_ID          = "konto_id";
   public static final String KEY_GEGENKONTO_NAME   = "empfaenger_name";
+  public static final String KEY_GEGENKONTO_NAME2  = "empfaenger_name2";
   public static final String KEY_GEGENKONTO_NUMMER = "empfaenger_konto";
   public static final String KEY_GEGENKONTO_BLZ    = "empfaenger_blz";
   public static final String KEY_ART               = "art";
@@ -104,7 +105,7 @@ public interface UmsatzService extends Service
    * umsatz_typ
    * zweck
    * kommentar
-   * 
+   *
    * @param options Map mit den Filter-Parametern.
    * @return Liste der Umsaetze.
    * @throws RemoteException
